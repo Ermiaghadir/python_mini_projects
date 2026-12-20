@@ -8,3 +8,4 @@
 | 08 | `8_mini_project.py` | [ it partitions the email into username and gmail.com part ] 
 | 09 | `9_mini_project.py` | [ it prints the factorial of the input number ] 
 | 10 | `10_mini_project.py` | [ it will print "*" as much as each person scores right behind it ]
+| 11 | `11_mini_project.py` | [ it\s a list which you can add, remove or change a user ]
