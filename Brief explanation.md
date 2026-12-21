@@ -1,13 +1,24 @@
-| 01 | `1_mini_project.py` | [ it checks if the input is divisible to 5 ] 
-| 02 | `2_mini_project.py` | [ it checks three inputs, which one is the largest number ] 
-| 03 | `3_mini_project.py` | [ it checks if the username and inputs match or not ] 
-| 04 | `4_mini_project.py` | [ it prints the prim numbers which are smaller than the input ] 
-| 05 | `5_mini_project.py` | [ it prints the average of the numbers it gets, till the input is "0" ] 
-| 06 | `6_mini_project.py` | [ it prints the numbers between two numbers input gets ] 
-| 07 | `7_mini_project.py` | [ it will return the input to the"." (the first sentence)] 
-| 08 | `8_mini_project.py` | [ it partitions the email into username and gmail.com part ] 
-| 09 | `9_mini_project.py` | [ it prints the factorial of the input number ] 
-| 10 | `10_mini_project.py` | [ it will print "*" as much as each person scores right behind it ]
-| 11 | `11_mini_project.py` | [ it\s a list which you can add, remove or change a user ]
-| 12 | `10_mini_project.py` | [ there is a list you can make for name, age and The city a person lives in  ]
+# Python Mini Projects
 
+A collection of 12 mini projects created while learning Python. Each project focuses on practicing different Python concepts and programming techniques.
+
+| No. | File Name | Description |
+|:---:|---|---|
+| 01 | `1_mini_project.py` | Checks whether the input number is divisible by 5. |
+| 02 | `2_mini_project.py` | Takes three numbers as input and finds the largest one. |
+| 03 | `3_mini_project.py` | Checks whether the entered username and password match the expected values. |
+| 04 | `4_mini_project.py` | Prints all prime numbers smaller than the input number. |
+| 05 | `5_mini_project.py` | Calculates the average of entered numbers until the user enters `0`. |
+| 06 | `6_mini_project.py` | Prints all numbers between two input numbers. |
+| 07 | `7_mini_project.py` | Returns the input to the first sentence-ending period (`.`). |
+| 08 | `8_mini_project.py` | Splits an email address into its username and `gmail.com` parts. |
+| 09 | `9_mini_project.py` | Calculates and prints the factorial of the input number. |
+| 10 | `10_mini_project.py` | Prints a number of `*` characters corresponding to each person's score. |
+| 11 | `11_mini_project.py` | Creates a list of users and allows you to add, remove, or modify users. |
+| 12 | `12_mini_project.py` | Creates a list containing people's names, ages, and the cities they live in. |
+
+---
+
+**Language:** Python
+
+**Purpose:** Practice Python fundamentals through small, practical projects.
