@@ -9,3 +9,5 @@
 | 09 | `9_mini_project.py` | [ it prints the factorial of the input number ] 
 | 10 | `10_mini_project.py` | [ it will print "*" as much as each person scores right behind it ]
 | 11 | `11_mini_project.py` | [ it\s a list which you can add, remove or change a user ]
+| 12 | `10_mini_project.py` | [ there is a list you can make for name, age and The city a person lives in  ]
+
