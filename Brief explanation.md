@@ -16,6 +16,9 @@ A collection of 12 mini projects created while learning Python. Each project foc
 | 10 | `10_mini_project.py` | Prints a number of `*` characters corresponding to each person's score. |
 | 11 | `11_mini_project.py` | Creates a list of users and allows you to add, remove, or modify users. |
 | 12 | `12_mini_project.py` | Creates a list containing people's names, ages, and the cities they live in. |
+| 13 | `13_mini_project.py` | A function that checks whether a number is even or odd. |
+| 14 | `14_mini_project.py` | A function that returns the first 100 characters of a text. |
+| 15 | `15_mini_project.py` | A function that encodes text by reversing each word while preserving its original capitalization. |
 
 ---
 
